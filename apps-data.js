@@ -1,0 +1,106 @@
+/**
+ * ============================================================================
+ * DUCT TAPE DIGITAL — EASY-TO-EDIT SITE & APP CATALOG CONFIG
+ * ============================================================================
+ * Edit this file whenever you want to:
+ *   • Rename an upcoming app or update its description
+ *   • Change an app's status from "Coming Soon" to "Available"
+ *   • Paste a live Google Play Store link (playStoreUrl)
+ *   • Swap a placeholder icon for a real image path (e.g. "assets/weather-icon.png")
+ *   • Add brand-new apps to the array below
+ * ============================================================================
+ */
+
+window.STUDIO_CONFIG = {
+  studioName: "Duct Tape Digital",
+  tagline: "Practical Android apps built to stick.",
+  email: "duct.tape.digital2026@gmail.com",
+  githubUrl: "https://github.com/Chris-ctrl-paste",
+  year: "2026",
+
+  apps: [
+    {
+      id: "milestone",
+      name: "Milestone",
+      category: "Health & Fitness",
+      status: "Flagship",        // Options: "Flagship", "Available", "In Development", "Coming Soon"
+      filterGroup: "live",       // Options: "live" or "upcoming"
+      featured: true,
+      accent: "#f5b942",
+      tagline: "Turn every workout into a journey across the world's greatest landmarks.",
+      description:
+        "Milestone is a modern workout and fitness tracker designed to keep you moving. Log your sessions, build lasting consistency, and watch your real-world effort unlock and construct iconic global landmarks along your path.",
+      iconType: "image",
+      iconSrc: "assets/milestone-icon.webp",
+      iconFallback: "assets/milestone-icon.png",
+      features: [
+        "Workout & Progress Tracking",
+        "Landmark Milestone Rewards",
+        "Streaks & Personal Records",
+        "Clean, Offline-Friendly UX"
+      ],
+      // Paste your Google Play URL here once published (leave "" to show "Launching on Google Play")
+      playStoreUrl: ""
+    },
+    {
+      id: "weather",
+      name: "Weather App",
+      category: "Weather",
+      status: "Coming Soon",
+      filterGroup: "upcoming",
+      featured: false,
+      accent: "#38bdf8",
+      tagline: "Fast, uncluttered forecasts designed for quick everyday decisions.",
+      description:
+        "Placeholder description — easily editable in apps-data.js. Accurate hourly and multi-day weather conditions, severe alerts, and clean radar views without ads or clutter.",
+      iconType: "svg",
+      iconKey: "weather",
+      features: [
+        "Hourly & 7-Day Forecast",
+        "Clean Minimal Interface",
+        "Instant Local Conditions"
+      ],
+      playStoreUrl: ""
+    },
+    {
+      id: "calories",
+      name: "Calorie Counter",
+      category: "Health & Nutrition",
+      status: "Coming Soon",
+      filterGroup: "upcoming",
+      featured: false,
+      accent: "#34d399",
+      tagline: "Effortless daily calorie and macro tracking that respects your time.",
+      description:
+        "Placeholder description — easily editable in apps-data.js. Log meals in seconds, track daily protein and macro targets, and pair naturally with your workout goals.",
+      iconType: "svg",
+      iconKey: "calories",
+      features: [
+        "Quick Meal Logging",
+        "Daily Macro & Calorie Goals",
+        "Progress Trends"
+      ],
+      playStoreUrl: ""
+    },
+    {
+      id: "shifts",
+      name: "Shift Planner",
+      category: "Productivity",
+      status: "Coming Soon",
+      filterGroup: "upcoming",
+      featured: false,
+      accent: "#a78bfa",
+      tagline: "Simple shift scheduling, rotation calendars, and pay estimates in one place.",
+      description:
+        "Placeholder description — easily editable in apps-data.js. Built for shift workers who need a clear monthly overview, custom shift patterns, reminders, and quick schedule sharing.",
+      iconType: "svg",
+      iconKey: "shifts",
+      features: [
+        "Custom Shift Rotations",
+        "Clear Calendar Overview",
+        "Smart Shift Reminders"
+      ],
+      playStoreUrl: ""
+    }
+  ]
+};

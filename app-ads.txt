@@ -1,0 +1,4 @@
+# Duct Tape Digital — app-ads.txt
+# If you monetize apps with Google AdMob in the future, paste your authorized seller line below.
+# Example:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duct Tape Digital — Independent Android App Studio</title>
+  <meta name="description" content="Duct Tape Digital is an independent Android app studio building Milestone and everyday utility apps for fitness, weather, nutrition, and shift planning." />
+  <meta property="og:title" content="Duct Tape Digital — Independent Android App Studio" />
+  <meta property="og:description" content="Practical Android apps built to stick. Home of Milestone and upcoming everyday tools." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/milestone-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Duct Tape Digital home">
+        <img src="assets/favicon.svg" alt="" class="brand-mark" width="34" height="34" />
+        <span class="brand-text">Duct Tape <span>Digital</span></span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#milestone">Milestone</a></li>
+          <li><a href="#apps">Apps</a></li>
+          <li><a href="#about">Studio</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="#contact">Support</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="nav-cta">
+        Contact Studio
+      </a>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            <span>Independent Android App Studio</span>
+          </div>
+
+          <h1 class="hero-title">
+            Everyday apps <span class="gradient-text">built to stick.</span>
+          </h1>
+
+          <p class="hero-lead">
+            <strong>Duct Tape Digital</strong> crafts fast, focused Android applications for real life — starting with <strong>Milestone</strong>, our workout companion that turns consistency into a world journey, with weather, nutrition, and shift-planning tools on the way.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#apps" class="btn btn-primary">
+              Explore Our Apps
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Developer Support</a>
+          </div>
+
+          <div class="hero-stats">
+            <div>
+              <div class="stat-value">4 Apps</div>
+              <div class="stat-label">1 Flagship &middot; 3 In Progress</div>
+            </div>
+            <div>
+              <div class="stat-value">Android</div>
+              <div class="stat-label">Google Play Platform</div>
+            </div>
+            <div>
+              <div class="stat-value">Privacy-First</div>
+              <div class="stat-label">Clean &amp; Transparent</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="showcase-card">
+            <div class="showcase-top">
+              <span class="pill pill-gold">Flagship Release</span>
+              <span class="pill pill-muted">Health &amp; Fitness</span>
+            </div>
+            <div class="showcase-icon-wrap">
+              <div class="showcase-icon-ring">
+                <picture>
+                  <source srcset="assets/milestone-icon.webp" type="image/webp" />
+                  <img src="assets/milestone-icon.png" alt="Milestone workout app icon" width="176" height="176" />
+                </picture>
+              </div>
+            </div>
+            <div class="showcase-body">
+              <h3>Milestone</h3>
+              <p>Log workouts, stay consistent, and turn your training progress into iconic landmarks around the globe.</p>
+              <div class="chip-row">
+                <span class="chip">Workout Tracker</span>
+                <span class="chip">World Milestones</span>
+                <span class="chip">Android</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured App: Milestone -->
+    <section id="milestone" class="section">
+      <div class="container">
+        <div class="spotlight-card reveal">
+          <div class="spotlight-media">
+            <picture>
+              <source srcset="assets/milestone-icon.webp" type="image/webp" />
+              <img src="assets/milestone-icon.png" alt="Milestone app icon" class="spotlight-icon" width="148" height="148" />
+            </picture>
+            <span class="pill pill-gold">Featured App</span>
+            <div class="spotlight-platform">Built for Android &middot; Duct Tape Digital</div>
+          </div>
+
+          <div class="spotlight-content">
+            <span class="eyebrow">Spotlight Release</span>
+            <h3>Milestone — Workout Tracker</h3>
+            <p>
+              Fitness works best when every session feels meaningful. Milestone combines straightforward workout tracking with visual global landmarks, turning daily discipline into tangible progress you can see and celebrate.
+            </p>
+
+            <div class="feature-grid">
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Fast workout logging</span>
+              </div>
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Global landmark milestones</span>
+              </div>
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Consistency &amp; streak insights</span>
+              </div>
+              <div class="feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Zero clutter, privacy-minded</span>
+              </div>
+            </div>
+
+            <div class="hero-actions" id="milestone-cta-wrap" style="margin-bottom: 0;">
+              <a href="#contact" class="btn btn-primary">Launching on Google Play</a>
+              <a href="privacy.html" class="btn btn-secondary">App Privacy Policy</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apps & Roadmap -->
+    <section id="apps" class="section">
+      <div class="container">
+        <div class="catalog-toolbar reveal">
+          <div class="section-header">
+            <span class="eyebrow">App Lineup</span>
+            <h2 class="section-title">What we&rsquo;re building</h2>
+            <p class="section-subtitle">
+              Focused mobile tools made for everyday routines. More releases are actively in development.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter apps">
+            <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All (4)</button>
+            <button class="filter-btn" role="tab" aria-selected="false" data-filter="live">Featured</button>
+            <button class="filter-btn" role="tab" aria-selected="false" data-filter="upcoming">Coming Soon</button>
+          </div>
+        </div>
+
+        <!-- Populated dynamically from apps-data.js -->
+        <div class="apps-grid reveal" id="apps-grid">
+          <noscript>
+            <p style="color: var(--text-secondary);">
+              Enable JavaScript to browse the full interactive app catalog: Milestone (Workout App), Weather App (Coming Soon), Calorie Counter (Coming Soon), and Shift Planner (Coming Soon).
+            </p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio Principles -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">About Duct Tape Digital</span>
+          <h2 class="section-title">Practical software without the bloat</h2>
+          <p class="section-subtitle">
+            We build tools we actually want on our own home screens — reliable, clean, and respectful of your battery and data.
+          </p>
+        </div>
+
+        <div class="pillars-grid reveal">
+          <div class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+              </svg>
+            </div>
+            <h3>Built to Stick</h3>
+            <p>No gimmicks or bloated menus. Every screen is tuned for speed so you can log a workout, check the forecast, or plan a shift in seconds.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3>Privacy by Default</h3>
+            <p>Your health, schedule, and daily habits belong to you. We minimize data collection and publish clear, readable privacy terms for every app.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+              </svg>
+            </div>
+            <h3>Active Indie Support</h3>
+            <p>Direct communication with the developer behind the code — bug reports, feature requests, and data inquiries get real human replies.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Developer Info -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div>
+            <span class="eyebrow">Developer Contact &amp; Support</span>
+            <h2 class="section-title">Get in touch with Duct Tape Digital</h2>
+            <p class="section-subtitle">
+              Questions about <strong>Milestone</strong>, feedback on upcoming apps, press inquiries, or privacy &amp; data requests? Reach us directly by email.
+            </p>
+
+            <div class="contact-email-box">
+              <a href="mailto:duct.tape.digital2026@gmail.com" class="contact-email-link">
+                duct.tape.digital2026@gmail.com
+              </a>
+              <button type="button" class="btn-ghost-sm" id="copy-email-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                Copy Email
+              </button>
+            </div>
+
+            <div class="hero-actions" style="margin-bottom: 0;">
+              <a href="mailto:duct.tape.digital2026@gmail.com?subject=Duct%20Tape%20Digital%20Support" class="btn btn-primary">
+                Send Support Email
+              </a>
+              <a href="privacy.html" class="btn btn-secondary">Read Privacy Policy</a>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <div class="contact-detail-row">
+              <span class="contact-detail-label">Developer / Company Name</span>
+              <span class="contact-detail-value">Duct Tape Digital</span>
+            </div>
+            <div class="contact-detail-row">
+              <span class="contact-detail-label">Support &amp; Verification Email</span>
+              <span class="contact-detail-value">
+                <a href="mailto:duct.tape.digital2026@gmail.com">duct.tape.digital2026@gmail.com</a>
+              </span>
+            </div>
+            <div class="contact-detail-row">
+              <span class="contact-detail-label">Platform</span>
+              <span class="contact-detail-value">Android (Google Play)</span>
+            </div>
+            <div class="contact-detail-row">
+              <span class="contact-detail-label">Legal &amp; Data Safety</span>
+              <span class="contact-detail-value">
+                <a href="privacy.html">Privacy Policy &amp; Data Deletion Info</a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        &copy; 2026 <strong>Duct Tape Digital</strong>. All rights reserved.
+      </div>
+      <div class="footer-links">
+        <a href="#milestone">Milestone</a>
+        <a href="#apps">Apps</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:duct.tape.digital2026@gmail.com">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="apps-data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
