@@ -739,11 +739,42 @@ h1, h2, h3, h4 {
   margin-bottom: 0.5rem;
 }
 
+.app-card-body {
+  flex: 1;
+  margin-bottom: 1.25rem;
+}
+
 .app-card-desc {
   color: var(--text-secondary);
   font-size: 0.94rem;
-  margin: 0 0 1.25rem;
-  flex: 1;
+  margin: 0;
+}
+
+.app-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  margin-top: 0.9rem;
+  padding: 0.68rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: rgba(245, 185, 66, 0.08);
+  border: 1px solid rgba(245, 185, 66, 0.24);
+  color: #fde68a;
+  font-size: 0.82rem;
+  line-height: 1.48;
+}
+
+.app-disclaimer svg {
+  width: 16px;
+  height: 16px;
+  color: var(--accent-gold);
+  flex-shrink: 0;
+  margin-top: 0.14rem;
+}
+
+.app-disclaimer strong {
+  color: var(--accent-gold);
+  font-weight: 600;
 }
 
 .app-card-footer {

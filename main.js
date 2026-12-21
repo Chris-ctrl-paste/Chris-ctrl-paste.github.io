@@ -121,6 +121,19 @@
           ? `<a class="btn-ghost-sm" href="${escapeHtml(app.playStoreUrl)}" target="_blank" rel="noopener noreferrer">View on Google Play &rarr;</a>`
           : `<span>${app.filterGroup === "live" ? "Google Play Release" : "In the Workshop"}</span>`;
 
+        const disclaimerHtml = app.disclaimer
+          ? `
+            <div class="app-disclaimer" role="note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="12" y1="8" x2="12" y2="12"/>
+                <line x1="12" y1="16" x2="12.01" y2="16"/>
+              </svg>
+              <span><strong>Disclaimer:</strong> ${escapeHtml(app.disclaimer)}</span>
+            </div>
+          `
+          : "";
+
         return `
           <article class="app-card" style="--card-glow: ${hexToGlow(app.accent)}">
             <div class="app-card-head">
@@ -131,7 +144,10 @@
             </div>
             <div class="app-meta-category">${escapeHtml(app.category)}</div>
             <h3>${escapeHtml(app.name)}</h3>
-            <p class="app-card-desc">${escapeHtml(app.description)}</p>
+            <div class="app-card-body">
+              <p class="app-card-desc">${escapeHtml(app.description)}</p>
+              ${disclaimerHtml}
+            </div>
             <div class="chip-row">${chips}</div>
             <div class="app-card-footer">
               <span>Android</span>

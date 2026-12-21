@@ -44,7 +44,7 @@ window.STUDIO_CONFIG = {
     },
     {
       id: "weather",
-      name: "Weather App",
+      name: "WeatherPulse",
       category: "Weather",
       status: "Coming Soon",
       filterGroup: "upcoming",
@@ -52,9 +52,11 @@ window.STUDIO_CONFIG = {
       accent: "#38bdf8",
       tagline: "Fast, uncluttered forecasts designed for quick everyday decisions.",
       description:
-        "Placeholder description — easily editable in apps-data.js. Accurate hourly and multi-day weather conditions, severe alerts, and clean radar views without ads or clutter.",
-      iconType: "svg",
-      iconKey: "weather",
+        "Fast, uncluttered hourly and multi-day weather conditions, severe alerts, and clean radar views without ads or clutter.",
+      disclaimer:
+        "Works best in Finland. Forecast accuracy and coverage for the rest of the world may vary and be hit-or-miss.",
+      iconType: "image",
+      iconSrc: "assets/weatherpulse-icon.png",
       features: [
         "Hourly & 7-Day Forecast",
         "Clean Minimal Interface",
