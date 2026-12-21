@@ -67,22 +67,25 @@ window.STUDIO_CONFIG = {
     },
     {
       id: "calories",
-      name: "Calorie Counter",
+      name: "Roast & Rise",
       category: "Health & Nutrition",
-      status: "Coming Soon",
-      filterGroup: "upcoming",
+      status: "Launching Soon",
+      filterGroup: "live",
       featured: false,
-      accent: "#34d399",
-      tagline: "Effortless daily calorie and macro tracking that respects your time.",
+      accent: "#fb923c",
+      tagline: "Count calories to fuel your prehistoric tribe with energy.",
       description:
-        "Placeholder description — easily editable in apps-data.js. Log meals in seconds, track daily protein and macro targets, and pair naturally with your workout goals.",
-      iconType: "svg",
-      iconKey: "calories",
+        "Roast & Rise turns everyday calorie tracking into a prehistoric adventure. Log your meals in seconds, stay on top of your daily energy goals, and channel your calories into fueling and growing your prehistoric tribe.",
+      iconType: "image",
+      iconSrc: "assets/roast-and-rise-icon.webp",
+      iconFallback: "assets/roast-and-rise-icon.png",
       features: [
-        "Quick Meal Logging",
-        "Daily Macro & Calorie Goals",
-        "Progress Trends"
+        "Quick Calorie & Meal Logging",
+        "Fuel Your Prehistoric Tribe",
+        "Daily Energy & Macro Goals",
+        "Tribe Progression"
       ],
+      footerNote: "Ready · Launching on Google Play",
       playStoreUrl: ""
     },
     {
