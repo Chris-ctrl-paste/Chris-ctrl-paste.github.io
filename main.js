@@ -112,6 +112,8 @@
       return app.filterGroup === filter;
     });
 
+    grid.classList.toggle("is-three", filtered.length === 3);
+
     grid.innerHTML = filtered
       .map((app) => {
         const chips = (app.features || [])
@@ -193,7 +195,22 @@
 
   /* ---------- Filter Tabs ---------- */
   function setupFilters() {
+    const tabs = document.querySelector(".filter-tabs");
     const buttons = document.querySelectorAll(".filter-btn");
+    const apps = config.apps || [];
+
+    const allBtn = document.querySelector('.filter-btn[data-filter="all"]');
+    if (allBtn) {
+      allBtn.textContent = `All (${apps.length})`;
+    }
+
+    const hasUpcoming = apps.some((a) => a.filterGroup === "upcoming");
+    const hasLive = apps.some((a) => a.filterGroup === "live");
+    if (tabs && (!hasUpcoming || !hasLive)) {
+      tabs.style.display = "none";
+      return;
+    }
+
     buttons.forEach((btn) => {
       btn.addEventListener("click", () => {
         buttons.forEach((b) => {

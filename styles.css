@@ -668,6 +668,10 @@ h1, h2, h3, h4 {
   gap: 1.35rem;
 }
 
+.apps-grid.is-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .app-card {
   position: relative;
   display: flex;
@@ -1066,7 +1070,8 @@ html.js-ready .reveal.is-visible {
     grid-template-columns: 1fr;
   }
 
-  .pillars-grid {
+  .pillars-grid,
+  .apps-grid.is-three {
     grid-template-columns: 1fr;
   }
 

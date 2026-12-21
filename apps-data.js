@@ -87,26 +87,6 @@ window.STUDIO_CONFIG = {
       ],
       footerNote: "Ready · Launching on Google Play",
       playStoreUrl: ""
-    },
-    {
-      id: "shifts",
-      name: "Shift Planner",
-      category: "Productivity",
-      status: "Coming Soon",
-      filterGroup: "upcoming",
-      featured: false,
-      accent: "#a78bfa",
-      tagline: "Simple shift scheduling, rotation calendars, and pay estimates in one place.",
-      description:
-        "Placeholder description — easily editable in apps-data.js. Built for shift workers who need a clear monthly overview, custom shift patterns, reminders, and quick schedule sharing.",
-      iconType: "svg",
-      iconKey: "shifts",
-      features: [
-        "Custom Shift Rotations",
-        "Clear Calendar Overview",
-        "Smart Shift Reminders"
-      ],
-      playStoreUrl: ""
     }
   ]
 };
