@@ -87,6 +87,7 @@
     const s = String(status || "").toLowerCase();
     if (s === "available") return "pill-emerald";
     if (s === "flagship") return "pill-gold";
+    if (s === "launching soon" || s === "ready") return "pill-cyan";
     return "pill-muted";
   }
 
@@ -119,7 +120,7 @@
 
         const actionHtml = app.playStoreUrl
           ? `<a class="btn-ghost-sm" href="${escapeHtml(app.playStoreUrl)}" target="_blank" rel="noopener noreferrer">View on Google Play &rarr;</a>`
-          : `<span>${app.filterGroup === "live" ? "Google Play Release" : "In the Workshop"}</span>`;
+          : `<span>${escapeHtml(app.footerNote || (app.filterGroup === "live" ? "Google Play Release" : "In the Workshop"))}</span>`;
 
         const disclaimerHtml = app.disclaimer
           ? `

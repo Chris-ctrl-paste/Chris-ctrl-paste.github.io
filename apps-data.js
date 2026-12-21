@@ -46,8 +46,8 @@ window.STUDIO_CONFIG = {
       id: "weather",
       name: "WeatherPulse",
       category: "Weather",
-      status: "Coming Soon",
-      filterGroup: "upcoming",
+      status: "Launching Soon",
+      filterGroup: "live",
       featured: false,
       accent: "#38bdf8",
       tagline: "Fast, uncluttered forecasts designed for quick everyday decisions.",
@@ -62,6 +62,7 @@ window.STUDIO_CONFIG = {
         "Clean Minimal Interface",
         "Instant Local Conditions"
       ],
+      footerNote: "Ready · Launching on Google Play",
       playStoreUrl: ""
     },
     {
